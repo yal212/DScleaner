@@ -35,14 +35,21 @@ the run was aborted, `2` for a bad path.
 
 ```sh
 brew tap yal212/dscleaner
+brew trust yal212/dscleaner   # one-time: approve this third-party tap
 brew install dscleaner
 ```
 
-Or in one line:
+Or in one line (after trusting the tap):
 
 ```sh
 brew install yal212/dscleaner/dscleaner
 ```
+
+> **Why `brew trust`?** Homebrew refuses to load formulae from personal
+> (third-party) taps until you explicitly trust them — a supply-chain safety
+> guard, since a tap is arbitrary Ruby. You only run it once per tap. To trust
+> just this formula instead of the whole tap:
+> `brew trust --formula yal212/dscleaner/dscleaner`.
 
 To build the bundled formula straight from a checkout instead:
 
