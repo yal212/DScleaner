@@ -31,15 +31,23 @@ the run was aborted, `2` for a bad path.
 
 ## Install
 
-### Via Homebrew (after a release is published)
+### Via Homebrew tap
 
 ```sh
-# Local formula, build from source:
-brew install --build-from-source ./Formula/dscleaner.rb
-
-# Or via a tap once homebrew-dscleaner exists:
 brew tap yal212/dscleaner
 brew install dscleaner
+```
+
+Or in one line:
+
+```sh
+brew install yal212/dscleaner/dscleaner
+```
+
+To build the bundled formula straight from a checkout instead:
+
+```sh
+brew install --build-from-source ./Formula/dscleaner.rb
 ```
 
 ### From source (development)

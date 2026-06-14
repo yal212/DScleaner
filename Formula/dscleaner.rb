@@ -3,10 +3,8 @@ class Dscleaner < Formula
 
   desc "Find and delete macOS .DS_Store files"
   homepage "https://github.com/yal212/DScleaner"
-  # TODO: replace url + sha256 after cutting the v0.1.0 GitHub release.
-  #   shasum -a 256 <downloaded-tarball>
   url "https://github.com/yal212/DScleaner/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "cfa1c2c25a68610b028e36a2fadfa469d275d11743b197bc48ad68cabe2f5bb7"
   license "MIT"
 
   depends_on "python@3.12"
